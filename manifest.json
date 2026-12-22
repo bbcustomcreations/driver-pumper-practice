@@ -1,0 +1,13 @@
+{
+  "name": "Driver/Pumper Practice",
+  "short_name": "Pumper Practice",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4f1",
+  "theme_color": "#f7f4f1",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
